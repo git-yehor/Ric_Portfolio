@@ -1,0 +1,27 @@
+[
+    {
+        "id": "one",
+        "title": "DeepBI",
+        "description": "Enable organizations to analyze large scale operational and customer data through interactive dashboards, real time monitoring, and predictive analytics. ",
+        "image": "ImageProjects/1.jpg",
+        "urlBtnLive": "https://deepbi.com/",
+        "urlBtnCode": "url code project"
+    },
+    {
+        "id": "two",
+        "title": "Protolabs",
+        "description": "Allows customers to upload product designs, request manufacturing quotations, track production workflows, and manage orders through a centralized web portal.",
+        "image": "ImageProjects/2.jpg",
+        "urlBtnLive": "https://www.protolabs.com/",
+        "urlBtnCode": "url code project"
+    },
+    {
+        "id": "three",
+        "title": "Ridge Wallet",
+        "description": "Ecommerce site for a premium lifestyle brand, featuring product catalogs, customer accounts, secure checkout, inventory management, and marketing automation tools.",
+        "image": "ImageProjects/3.jpg",
+        "urlBtnLive": "https://ridgewallet.eu/",
+        "urlBtnCode": "url code project"
+    }
+
+]
