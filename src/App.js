@@ -13,19 +13,19 @@ import "./App.css";
 
 
 function App() {
-    const [init, setInit] = useState(false);
+    const [particlesReady, setParticlesReady] = useState(false);
 
     useEffect(() => {
-        if (init) {
+        if (particlesReady) {
             return;
         }
 
         initParticlesEngine(async (engine) => {
             await loadFull(engine);
         }).then(() => {
-            setInit(true);
+            setParticlesReady(true);
         });
-    }, []);
+    }, [particlesReady]);
 
     const aboutRef = useRef(null);
     const topRef = useRef(null);
@@ -40,7 +40,7 @@ function App() {
 
     return (
         <div className="App">
-           {init && <Particles options={particlesOptions} />}
+           {particlesReady && <Particles options={particlesOptions} />}
            
             <div className="knowBtn" ref={topRef}>
                 <Home />

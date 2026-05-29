@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import {Container,Row,Col,Image} from "react-bootstrap";
-import { FaEye, FaCode} from "react-icons/fa";
+import { FaEye } from "react-icons/fa";
 import Data from "./data.json";
 
 const getProjectImageSrc = (imagePath) => {
@@ -57,7 +57,7 @@ const ProjectsCard = () => {
                                         </div>
 
                                         <div className="tc btns">
-                                            <a href={data.urlBtnLive} target="_blank" className="btnLive f3 tc no-underline inline-flex items-center ba br4 pointer">
+                                            <a href={data.urlBtnLive} target="_blank" rel="noreferrer" className="btnLive f3 tc no-underline inline-flex items-center ba br4 pointer">
                                                 <FaEye className="btnLiveIcon"/> <b className="live">Live</b>
                                             </a>
                                             {/* <a href={data.urlBtnCode} target="_blank" className="btnSource f3 tc no-underline inline-flex items-center ba br4 pointer">
